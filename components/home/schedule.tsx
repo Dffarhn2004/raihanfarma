@@ -1,6 +1,6 @@
 import { Icon } from "@/components/ui/icon";
 import { WHATSAPP_URL } from "@/lib/constants";
-import { DOCTOR, PSYCHOLOGIST } from "@/lib/site-data";
+import { DOCTOR, PRACTICE_SCHEDULE, PSYCHOLOGIST } from "@/lib/site-data";
 
 type ScheduleProps = {
   showHeading?: boolean;
@@ -18,11 +18,11 @@ function ScheduleCards() {
         </div>
         <div className="schedule-row">
           <span>Senin – Sabtu</span>
-          <b>{DOCTOR.weekdayHours}</b>
+          <b>{PRACTICE_SCHEDULE.doctorWeekdayHours}</b>
         </div>
         <div className="schedule-row">
           <span>Minggu</span>
-          <b>19.00 - 21.00</b>
+          <b>{PRACTICE_SCHEDULE.doctorSundayHours}</b>
         </div>
         <p className="schedule-note">
           Jam praktik dapat berubah. Sebaiknya konfirmasi ketersediaan dokter

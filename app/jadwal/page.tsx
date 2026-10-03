@@ -4,11 +4,11 @@ import { Icon } from "@/components/ui/icon";
 import { PageNav } from "@/components/layout/page-nav";
 import { SiteShell } from "@/components/layout/site-shell";
 import { SITE_URL, WHATSAPP_URL } from "@/lib/constants";
-import { DOCTOR, PSYCHOLOGIST } from "@/lib/site-data";
+import { DOCTOR, PRACTICE_SCHEDULE, PSYCHOLOGIST } from "@/lib/site-data";
 
 export const metadata: Metadata = {
   title: "Jadwal Praktik Dokter & Psikologi Tanjung",
-  description: `Jadwal praktik ${DOCTOR.name} (Senin–Sabtu ${DOCTOR.weekdayHours}, Minggu 19.00–21.00) dan konsultasi psikologi ${PSYCHOLOGIST.name} dengan janji di Raihan Farma, Tanjung Tabalong.`,
+  description: `Jadwal praktik ${DOCTOR.name} (Senin–Sabtu 16.00–21.00, Minggu 19.00–21.00) dan konsultasi psikologi ${PSYCHOLOGIST.name} dengan janji di Raihan Farma, Tanjung Tabalong.`,
   keywords: [
     "jadwal dokter Tanjung",
     "jadwal psikolog Tabalong",
@@ -66,11 +66,11 @@ export default function JadwalPage() {
               </div>
               <div className="schedule-row">
                 <span>Senin – Sabtu</span>
-                <b>{DOCTOR.weekdayHours}</b>
+                <b>{PRACTICE_SCHEDULE.doctorWeekdayHours}</b>
               </div>
               <div className="schedule-row">
                 <span>Minggu</span>
-                <b>19.00 - 21.00</b>
+                <b>{PRACTICE_SCHEDULE.doctorSundayHours}</b>
               </div>
               <p className="schedule-note">
                 Jam praktik dapat berubah. Sebaiknya konfirmasi ketersediaan dokter

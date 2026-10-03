@@ -1,4 +1,5 @@
 import { Icon } from "@/components/ui/icon";
+import Image from "next/image";
 import { DOCTOR_IMAGE, WHATSAPP_URL } from "@/lib/constants";
 import { DOCTOR, PSYCHOLOGIST } from "@/lib/site-data";
 
@@ -34,9 +35,13 @@ export function DoctorSection({ showHeading = true }: DoctorSectionProps) {
                 <span>PROFIL DOKTER</span>
                 <b>{DOCTOR.name}</b>
               </div>
-              <img
+              <Image
                 className="doctor-photo"
                 src={DOCTOR_IMAGE}
+                width={960}
+                height={960}
+                sizes="(max-width: 850px) 560px, 50vw"
+                loading="lazy"
                 alt={`${DOCTOR.name} — Dokter Umum Raihan Farma`}
               />
             </div>

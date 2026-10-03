@@ -1,5 +1,5 @@
 import { Icon } from "@/components/ui/icon";
-import { MAPS_DIRECTIONS_URL, MAPS_EMBED_URL, WHATSAPP_URL } from "@/lib/constants";
+import { BUSINESS, MAPS_DIRECTIONS_URL, MAPS_EMBED_URL, WHATSAPP_URL } from "@/lib/constants";
 
 type LocationProps = {
   showHeading?: boolean;
@@ -16,6 +16,7 @@ export function Location({ showHeading = true }: LocationProps) {
             width={600}
             height={450}
             referrerPolicy="no-referrer-when-downgrade"
+            loading="lazy"
             allowFullScreen
           />
         </div>
@@ -31,13 +32,13 @@ export function Location({ showHeading = true }: LocationProps) {
             </>
           ) : null}
           <p className="address">
-            Apotek Raihan Farma
+            {BUSINESS.name}
             <br />
-            Jl. Basuki Rahmat No.29 RT.03
+            {BUSINESS.address.streetAddress}
             <br />
-            Hikun, Kecamatan Tanjung
+            {BUSINESS.address.locality}, Kecamatan {BUSINESS.address.city}
             <br />
-            Kabupaten Tabalong, Kalimantan Selatan 71571
+            Kabupaten Tabalong, {BUSINESS.address.region} {BUSINESS.address.postalCode}
           </p>
           <div className="location-actions">
             <a

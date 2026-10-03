@@ -47,7 +47,6 @@ Nomor yang muncul pada listing bisnis:
 
 **0852-4709-2025**
 
-Informasi tersebut harus dikonfirmasi kembali sebelum production.
 
 Raihan Farma juga memiliki pelayanan praktik dokter umum, sehingga website tidak boleh hanya terlihat seperti website toko obat.
 

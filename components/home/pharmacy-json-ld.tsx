@@ -1,5 +1,5 @@
-import { DOCTOR_IMAGE, LOGO_PATH, MAPS_URL, SITE_URL } from "@/lib/constants";
-import { DOCTOR, FAQS, PSYCHOLOGIST } from "@/lib/site-data";
+import { BUSINESS, DOCTOR_IMAGE, LOGO_PATH, MAPS_URL, SITE_URL } from "@/lib/constants";
+import { DOCTOR, FAQS, PRACTICE_SCHEDULE, PSYCHOLOGIST } from "@/lib/site-data";
 
 export function PharmacyJsonLd() {
   const data = {
@@ -17,27 +17,48 @@ export function PharmacyJsonLd() {
       {
         "@type": ["Pharmacy", "MedicalBusiness", "LocalBusiness"],
         "@id": `${SITE_URL}/#business`,
-        name: "Apotek Raihan Farma",
-        alternateName: "Raihan Farma",
+        name: BUSINESS.name,
+        alternateName: BUSINESS.alternateName,
         url: SITE_URL,
         description:
           "Apotek Raihan Farma di Hikun, Tanjung, Tabalong melayani kebutuhan obat, praktik dokter umum, dan praktik psikologi bersama Saudah, S. Psi Psikolog.",
         logo: `${SITE_URL}${LOGO_PATH}`,
         image: `${SITE_URL}${LOGO_PATH}`,
-        telephone: "+6285247092025",
+        telephone: BUSINESS.phone,
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Jl. Basuki Rahmat No.29 RT.03, Hikun",
-          addressLocality: "Tanjung",
-          addressRegion: "Kalimantan Selatan",
-          postalCode: "71571",
-          addressCountry: "ID"
+          streetAddress: BUSINESS.address.streetAddress,
+          addressLocality: BUSINESS.address.city,
+          addressRegion: BUSINESS.address.region,
+          postalCode: BUSINESS.address.postalCode,
+          addressCountry: BUSINESS.address.country
         },
         geo: {
           "@type": "GeoCoordinates",
-          latitude: -2.143437,
-          longitude: 115.3892257
+          latitude: BUSINESS.coordinates.latitude,
+          longitude: BUSINESS.coordinates.longitude
         },
+        openingHoursSpecification: [
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            opens: "16:00",
+            closes: "21:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: "Sunday",
+            opens: "19:00",
+            closes: "21:00"
+          }
+        ],
         hasMap: MAPS_URL,
         areaServed: [
           "Tanjung",

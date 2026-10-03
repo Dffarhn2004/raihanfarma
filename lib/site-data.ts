@@ -55,7 +55,6 @@ export const SCHEDULE_DAYS = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabt
 export const DOCTOR = {
   name: "dr. H. Syaifullah, MM",
   role: "Dokter Umum",
-  weekdayHours: "16.00 – 21.00",
   blurb: "Konsultasi dan pemeriksaan kesehatan umum bagi anak, dewasa, dan keluarga."
 } as const;
 
@@ -64,4 +63,11 @@ export const PSYCHOLOGIST = {
   role: "Psikolog",
   hoursNote: "Dengan janji",
   blurb: "Konsultasi psikologi untuk individu dan keluarga di Raihan Farma."
+} as const;
+
+export const PRACTICE_SCHEDULE = {
+  doctorWeekdays: "Senin–Sabtu",
+  doctorWeekdayHours: "16.00–21.00",
+  doctorSunday: "Minggu",
+  doctorSundayHours: "19.00–21.00"
 } as const;

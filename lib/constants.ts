@@ -20,6 +20,21 @@ export const MAPS_EMBED_URL =
 export const PHONE_TEL = "tel:+6285247092025";
 export const PHONE_DISPLAY = "0852-4709-2025";
 
+export const BUSINESS = {
+  name: "Apotek Raihan Farma",
+  alternateName: "Raihan Farma",
+  phone: "+6285247092025",
+  address: {
+    streetAddress: "Jl. Basuki Rahmat No.29 RT.03",
+    locality: "Hikun",
+    city: "Tanjung",
+    region: "Kalimantan Selatan",
+    postalCode: "71571",
+    country: "ID"
+  },
+  coordinates: { latitude: -2.143437, longitude: 115.3892257 }
+} as const;
+
 export const DOCTOR_IMAGE = "/images/doctor.png";
 
 export const LOGO_PATH = "/Logo.png";
