@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleBody } from "@/components/artikel/article-body";
@@ -35,12 +36,14 @@ export function generateMetadata({ params }: ArticlePageProps): Metadata {
       modifiedTime: article.updatedAt || undefined,
       authors: [article.author],
       locale: "id_ID",
-      siteName: "Raihan Farma"
+      siteName: "Raihan Farma",
+      images: article.cover ? [{ url: article.cover, alt: article.coverAlt ?? article.title }] : undefined
     },
     twitter: {
       card: "summary_large_image",
       title: article.metaTitle,
-      description: article.metaDescription
+      description: article.metaDescription,
+      images: article.cover ? [article.cover] : undefined
     }
   };
 }
@@ -68,7 +71,8 @@ export default function ArticleDetailPage({ params }: ArticlePageProps) {
       url: SITE_URL
     },
     mainEntityOfPage: `${SITE_URL}/artikel/${article.slug}`,
-    keywords: article.keywords.join(", ")
+    keywords: article.keywords.join(", "),
+    image: article.cover ? `${SITE_URL}${article.cover}` : undefined
   };
 
   return (
@@ -99,6 +103,18 @@ export default function ArticleDetailPage({ params }: ArticlePageProps) {
                 </p>
                 <p className="article-lead">{article.metaDescription}</p>
               </header>
+
+              {article.cover ? (
+                <figure className="article-detail-cover">
+                  <Image
+                    src={article.cover}
+                    alt={article.coverAlt ?? `Ilustrasi artikel: ${article.title}`}
+                    fill
+                    sizes="(max-width: 850px) 100vw, 720px"
+                    priority
+                  />
+                </figure>
+              ) : null}
 
               <ArticleBody content={article.content} />
 

@@ -24,7 +24,7 @@ export function HomePage({ latestArticles }: HomePageProps) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <main>
+    <main className="homepage-redesign">
       <Navbar
         menuOpen={menuOpen}
         onToggleMenu={() => setMenuOpen(!menuOpen)}

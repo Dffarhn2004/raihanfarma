@@ -1,93 +1,78 @@
-"use client";
-
-import { useState } from "react";
-import { BrandLogo } from "@/components/ui/brand-logo";
+import Image from "next/image";
 import { Icon } from "@/components/ui/icon";
-import { WHATSAPP_URL } from "@/lib/constants";
-import { HEALTH_ICONS } from "@/lib/site-data";
+import { DOCTOR_IMAGE, MAPS_DIRECTIONS_URL, WHATSAPP_URL } from "@/lib/constants";
+import { DOCTOR } from "@/lib/site-data";
 
 export function Hero() {
-  const [activeHealthIcon, setActiveHealthIcon] = useState(0);
-
   return (
-    <section id="beranda" className="hero">
-      <div className="container hero-grid">
-        <div className="hero-copy">
-          <p className="eyebrow">
-            <span className="eyebrow-dot" /> APOTEK · DOKTER UMUM · PSIKOLOGI
+    <section id="beranda" className="hero editorial-hero">
+      <div className="container editorial-hero-grid">
+        <div className="editorial-hero-copy">
+          <p className="editorial-kicker">
+            <span className="editorial-kicker-mark" /> KESEHATAN KELUARGA · HIKUN
           </p>
-          <h1 className="hero-seo-title">
-            Apotek, Dokter Umum &amp; Psikologi di Tanjung, Tabalong
-          </h1>
-          <p className="hero-tagline">
-            Kesehatan Anda,
+          <h1 className="editorial-hero-title">
+            Kesehatan keluarga,
             <br />
-            <em>lebih dekat.</em>
+            <em>dekat dari rumah.</em>
+          </h1>
+          <p className="editorial-hero-lead">
+            Apotek, praktik dokter umum, dan layanan psikologi untuk warga
+            Tanjung — hadir di satu tempat di Hikun.
           </p>
-          <p className="hero-lead">
-            Konsultasi dokter umum, praktik psikologi, dan kebutuhan obat di
-            Raihan Farma — satu tempat yang mudah dijangkau.
-          </p>
-          <div className="hero-actions">
+          <div className="editorial-hero-actions">
             <a className="button primary" href={WHATSAPP_URL}>
-              Daftar via WhatsApp <Icon name="arrow" />
+              Hubungi via WhatsApp <Icon name="arrow" />
             </a>
             <a className="button secondary" href="/jadwal">
               Lihat jadwal praktik
             </a>
           </div>
-          <div className="trust-row">
-            <span>
-              <Icon name="check" /> Dokter umum
+          <a
+            className="editorial-address"
+            href={MAPS_DIRECTIONS_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span className="editorial-address-icon">
+              <Icon name="pin" />
             </span>
             <span>
-              <Icon name="check" /> Apotek
+              Jl. Basuki Rahmat No.29, Hikun
+              <small>Petunjuk arah ke Raihan Farma</small>
             </span>
-            <span>
-              <Icon name="check" /> Psikologi
-            </span>
-          </div>
+            <Icon name="arrow" />
+          </a>
         </div>
-        <div className="hero-visual health-visual" aria-label="Layanan kesehatan Raihan Farma">
-          <div className="health-aura aura-one" />
-          <div className="health-aura aura-two" />
-          <div className="health-particle particle-one" />
-          <div className="health-particle particle-two" />
-          <div className="health-particle particle-three" />
-          <div className="health-orbit orbit-outer" />
-          <div className="health-orbit orbit-inner" />
-          <div className="health-center">
-            <BrandLogo size="hero" priority />
-            <span className="center-wordmark">
-              raihan<em>farma</em>
-            </span>
-            <span className="center-tagline">Kesehatan lebih dekat</span>
-            <svg className="heartbeat" viewBox="0 0 150 28" aria-hidden="true">
-              <path d="M2 15h34l8-11 12 22 10-17 8 6h74" />
-            </svg>
+
+        <div className="editorial-hero-visual">
+          <div className="editorial-photo-frame">
+            <Image
+              className="editorial-doctor-photo"
+              src={DOCTOR_IMAGE}
+              fill
+              priority
+              sizes="(max-width: 760px) 90vw, 47vw"
+              alt={`${DOCTOR.name}, dokter umum di Raihan Farma`}
+            />
+            <div className="editorial-photo-wash" />
+            <div className="editorial-photo-topline">
+              <span>RAIHAN FARMA</span>
+              <span>HIKUN · TANJUNG</span>
+            </div>
+            <div className="editorial-doctor-caption">
+              <div>
+                <span>LAYANAN DOKTER UMUM</span>
+                <strong>{DOCTOR.name}</strong>
+              </div>
+              <a href="/tim" aria-label="Kenali tim Raihan Farma">
+                <Icon name="arrow" />
+              </a>
+            </div>
           </div>
-          {HEALTH_ICONS.map((item, index) => (
-            <button
-              key={item.title}
-              className={`health-node node-${index + 1}${activeHealthIcon === index ? " active" : ""}`}
-              onMouseEnter={() => setActiveHealthIcon(index)}
-              onFocus={() => setActiveHealthIcon(index)}
-              onClick={() => setActiveHealthIcon(index)}
-              aria-label={`${item.title}: ${item.detail}`}
-              type="button"
-            >
-              <Icon name={item.icon} />
-              <span>{item.title}</span>
-            </button>
-          ))}
-          <div className="health-caption" aria-live="polite">
-            <span className="caption-spark">
-              <Icon name="check" />
-            </span>
-            <span>
-              <small>{HEALTH_ICONS[activeHealthIcon].title}</small>
-              <strong>{HEALTH_ICONS[activeHealthIcon].detail}</strong>
-            </span>
+          <div className="editorial-photo-index" aria-hidden="true">
+            <span>01</span>
+            <span>DEKAT · HANGAT · TERARAH</span>
           </div>
         </div>
       </div>

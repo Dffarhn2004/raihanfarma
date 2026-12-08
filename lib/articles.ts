@@ -16,6 +16,8 @@ type ArticleFrontmatter = {
   meta_description?: string;
   category?: string;
   keywords?: string[];
+  cover?: string;
+  cover_alt?: string;
   published_at?: string;
   updated_at?: string;
   author?: string;
@@ -36,6 +38,8 @@ function parseArticleFile(filename: string): Article {
     throw new Error(`Artikel ${filename} harus punya slug dan title di frontmatter.`);
   }
 
+  const articleContent = rewriteInternalLinks(content.trim());
+
   return {
     slug: fm.slug,
     title: fm.title,
@@ -43,10 +47,13 @@ function parseArticleFile(filename: string): Article {
     metaDescription: fm.meta_description ?? "",
     category: fm.category ?? "Edukasi Kesehatan",
     keywords: fm.keywords ?? [],
+    cover: fm.cover,
+    coverAlt: fm.cover_alt,
+    readingMinutes: Math.max(1, Math.round(articleContent.split(/\s+/).length / 200)),
     publishedAt: fm.published_at ?? "",
     updatedAt: fm.updated_at ?? fm.published_at ?? "",
     author: fm.author ?? "Tim Edukasi Raihan Farma",
-    content: rewriteInternalLinks(content.trim())
+    content: articleContent
   };
 }
 
