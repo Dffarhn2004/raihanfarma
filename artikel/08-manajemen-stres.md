@@ -3,6 +3,8 @@ title: "Stres Tidak Selalu Buruk, tetapi Perlu Dikelola: 7 Kebiasaan yang Bisa D
 slug: "cara-mengelola-stres-sehari-hari"
 meta_title: "Cara Mengelola Stres Sehari-hari dengan Sehat | Raihan Farma"
 meta_description: "Stres adalah respons alami terhadap tekanan. Kenali tanda stres berlebih dan kebiasaan sederhana yang dapat membantu mengelolanya."
+cover: "/images/articles/manajemen-stres.webp"
+cover_alt: "Ilustrasi seseorang mengambil jeda tenang di dekat jendela."
 category: "Pola Hidup Sehat"
 keywords: ["cara mengatasi stres", "manajemen stres", "stres kerja", "kesehatan mental", "hidup sehat"]
 published_at: "2026-09-13"

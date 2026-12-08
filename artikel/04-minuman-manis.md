@@ -3,6 +3,8 @@ title: "Sering Minum Manis Setiap Hari? Ini Alasan Mengapa Kebiasaan Itu Perlu D
 slug: "kurangi-minuman-manis-setiap-hari"
 meta_title: "Kurangi Minuman Manis untuk Pola Hidup Lebih Sehat | Raihan Farma"
 meta_description: "Hampir separuh penduduk Indonesia usia >3 tahun mengonsumsi lebih dari satu minuman berpemanis setiap hari. Pelajari cara menguranginya."
+cover: "/images/articles/minuman-manis.webp"
+cover_alt: "Ilustrasi minuman manis dan air putih di meja rumah."
 category: "Pola Hidup Sehat"
 keywords: ["minuman manis", "gula harian", "diabetes", "pola hidup sehat", "Tabalong sehat"]
 published_at: "2026-09-13"

@@ -3,6 +3,8 @@ title: "Rokok dan Vape Bukan Pilihan Aman: Mengapa Berhenti Nikotin Menjadi Inve
 slug: "rokok-vape-bukan-pilihan-aman"
 meta_title: "Rokok & Vape Tidak Aman untuk Kesehatan | Raihan Farma"
 meta_description: "WHO menegaskan semua bentuk tembakau berbahaya dan rokok elektrik tidak aman. Pahami risiko nikotin, vape, dan paparan asap."
+cover: "/images/articles/rokok-vape.webp"
+cover_alt: "Ilustrasi rokok dan perangkat vape yang diletakkan di atas meja."
 category: "Pola Hidup Sehat"
 keywords: ["bahaya vape", "bahaya rokok", "berhenti merokok", "nikotin", "kesehatan paru"]
 published_at: "2026-09-13"

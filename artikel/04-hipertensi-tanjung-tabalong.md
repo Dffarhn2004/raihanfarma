@@ -3,6 +3,8 @@ title: "Hipertensi Sering Tanpa Gejala: Mengapa Warga Tanjung Tabalong Perlu Cek
 slug: "hipertensi-tanjung-tabalong-cek-tekanan-darah"
 meta_title: "Hipertensi & Cek Tekanan Darah di Tabalong | Raihan Farma"
 meta_description: "Hipertensi sering tidak bergejala. Ketahui faktor risiko, tanda bahaya, dan pentingnya skrining tekanan darah bagi warga Tanjung Tabalong."
+cover: "/images/articles/hipertensi-tanjung-tabalong.webp"
+cover_alt: "Ilustrasi perempuan lanjut usia mengukur tekanan darah di rumah."
 category: "Penyakit Tidak Menular"
 keywords: ["hipertensi Tabalong", "cek tekanan darah Tanjung", "dokter umum Tabalong", "tekanan darah tinggi"]
 published_at: "2026-09-13"

@@ -3,6 +3,8 @@ title: "Tidur 7–9 Jam: Mengapa Kualitas Tidur Sama Pentingnya dengan Pola Maka
 slug: "tidur-7-9-jam-kualitas-tidur"
 meta_title: "Tidur 7–9 Jam & Cara Meningkatkan Kualitas Tidur | Raihan Farma"
 meta_description: "Orang dewasa umumnya membutuhkan sekitar 7–9 jam tidur. Pelajari kebiasaan sederhana untuk membantu tidur lebih berkualitas."
+cover: "/images/articles/tidur-7-9-jam.webp"
+cover_alt: "Ilustrasi persiapan tidur di kamar yang tenang pada malam hari."
 category: "Pola Hidup Sehat"
 keywords: ["tidur 7 9 jam", "kualitas tidur", "susah tidur", "pola tidur sehat", "kesehatan Tanjung"]
 published_at: "2026-09-13"

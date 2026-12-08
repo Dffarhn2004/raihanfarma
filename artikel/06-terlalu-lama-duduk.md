@@ -3,6 +3,8 @@ title: "Terlalu Lama Duduk Juga Perlu Diperhatikan: Cara Lebih Aktif Saat Kerja 
 slug: "terlalu-lama-duduk-sedentary"
 meta_title: "Terlalu Lama Duduk? Cara Kurangi Sedentary | Raihan Farma"
 meta_description: "Kerja di depan komputer, berkendara, dan menonton lama termasuk perilaku sedentari. Pelajari cara sederhana mengurangi waktu duduk."
+cover: "/images/articles/terlalu-lama-duduk.webp"
+cover_alt: "Ilustrasi pekerja berdiri dan melakukan peregangan di dekat meja kerja."
 category: "Pola Hidup Sehat"
 keywords: ["terlalu lama duduk", "sedentary", "kerja depan komputer", "aktivitas fisik", "jalan kaki"]
 published_at: "2026-09-13"

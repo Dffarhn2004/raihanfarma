@@ -3,6 +3,8 @@ title: "Batuk Lebih dari 2 Minggu Jangan Diabaikan: Kapan Perlu Curiga TBC?"
 slug: "batuk-lebih-dua-minggu-tbc-tabalong"
 meta_title: "Batuk >2 Minggu: Kapan Perlu Periksa TBC? | Raihan Farma"
 meta_description: "Batuk menetap lebih dari 2 minggu dapat menjadi salah satu gejala TBC. Kenali gejala lain, penularan, dan kapan perlu periksa."
+cover: "/images/articles/batuk-dua-minggu-tbc.webp"
+cover_alt: "Ilustrasi konsultasi di fasilitas kesehatan oleh pasien dengan batuk."
 category: "Penyakit Menular"
 keywords: ["batuk 2 minggu", "TBC Tabalong", "gejala TBC", "dokter batuk Tanjung"]
 published_at: "2026-09-13"

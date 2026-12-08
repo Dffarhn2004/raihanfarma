@@ -3,6 +3,8 @@ title: "Kasus Diabetes di Tabalong Meningkat: Kenali Gejala, Faktor Risiko, dan 
 slug: "diabetes-tabalong-gejala-faktor-risiko"
 meta_title: "Diabetes di Tabalong: Gejala & Kapan Perlu Periksa | Raihan Farma"
 meta_description: "Kasus diabetes di Tabalong meningkat pada 2025. Kenali gejala, faktor risiko, pencegahan, dan kapan perlu konsultasi dokter."
+cover: "/images/articles/diabetes-tabalong.webp"
+cover_alt: "Ilustrasi konsultasi tentang pemeriksaan kesehatan di fasilitas komunitas."
 category: "Penyakit Tidak Menular"
 keywords: ["diabetes Tabalong", "gejala diabetes", "dokter umum Tanjung Tabalong", "diabetes melitus"]
 published_at: "2026-09-13"

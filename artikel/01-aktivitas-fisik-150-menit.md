@@ -3,6 +3,8 @@ title: "150 Menit Aktivitas Fisik per Minggu: Target Sederhana untuk Mulai Hidup
 slug: "aktivitas-fisik-150-menit-per-minggu"
 meta_title: "150 Menit Aktivitas Fisik per Minggu | Raihan Farma"
 meta_description: "WHO merekomendasikan orang dewasa aktif bergerak setiap minggu. Pelajari cara mencapai 150 menit aktivitas fisik secara realistis."
+cover: "/images/articles/aktivitas-fisik-150-menit.webp"
+cover_alt: "Ilustrasi perempuan berjalan kaki di lingkungan perumahan saat pagi hari."
 category: "Pola Hidup Sehat"
 keywords: ["aktivitas fisik", "olahraga 150 menit", "jalan kaki", "hidup sehat Tanjung Tabalong", "Raihan Farma"]
 published_at: "2026-09-13"
