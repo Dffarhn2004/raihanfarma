@@ -3,6 +3,8 @@ title: "Garam Kurang dari 5 Gram Sehari: Mengapa Natrium Perlu Diperhatikan?"
 slug: "kurangi-garam-natrium-5-gram"
 meta_title: "Batasi Garam <5 Gram per Hari | Raihan Farma"
 meta_description: "WHO merekomendasikan orang dewasa membatasi garam kurang dari 5 gram per hari. Ketahui sumber natrium tersembunyi dan cara menguranginya."
+cover: "/images/articles/kurangi-garam.webp"
+cover_alt: "Ilustrasi kegiatan memasak dengan rempah dan jeruk nipis untuk memberi rasa."
 category: "Pola Hidup Sehat"
 keywords: ["garam 5 gram", "natrium", "hipertensi", "tekanan darah", "pola makan sehat"]
 published_at: "2026-09-13"

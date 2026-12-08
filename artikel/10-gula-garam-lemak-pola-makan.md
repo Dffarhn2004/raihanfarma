@@ -3,6 +3,8 @@ title: "Gula, Garam, dan Lemak Berlebih: Kebiasaan Makan yang Perlu Mulai Diperh
 slug: "gula-garam-lemak-pola-makan-sehat-tabalong"
 meta_title: "Kurangi Gula, Garam & Lemak untuk Kesehatan | Raihan Farma"
 meta_description: "Pola makan tinggi gula, garam, dan lemak berkaitan dengan obesitas, diabetes, hipertensi, dan penyakit jantung. Mulai perubahan sederhana."
+cover: "/images/articles/gula-garam-lemak-pola-makan.webp"
+cover_alt: "Ilustrasi keluarga menikmati hidangan rumahan dengan sayur, lauk, dan buah."
 category: "Gaya Hidup Sehat"
 keywords: ["pola makan sehat", "gula garam lemak", "diabetes Tabalong", "hipertensi Tabalong"]
 published_at: "2026-09-13"

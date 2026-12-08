@@ -3,6 +3,8 @@ title: "Swamedikasi yang Aman: Kapan Boleh Mengobati Keluhan Ringan Sendiri?"
 slug: "swamedikasi-aman-obat-bebas-apotek"
 meta_title: "Swamedikasi Aman & Penggunaan Obat Bebas | Raihan Farma"
 meta_description: "Swamedikasi dapat dilakukan untuk keluhan ringan dengan obat yang sesuai. Pelajari cara membaca label, peran apoteker, dan kapan perlu dokter."
+cover: "/images/articles/swamedikasi-aman-apotek.webp"
+cover_alt: "Ilustrasi konsultasi pelanggan dan apoteker mengenai obat bebas."
 category: "Obat dan Farmasi"
 keywords: ["swamedikasi", "apotek Tanjung Tabalong", "obat bebas", "konsultasi apoteker"]
 published_at: "2026-09-13"

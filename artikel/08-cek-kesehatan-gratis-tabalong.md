@@ -3,6 +3,8 @@ title: "23 Ribu Lebih Warga Tabalong Ikut Cek Kesehatan Gratis: Mengapa Skrining
 slug: "cek-kesehatan-gratis-tabalong-skrining"
 meta_title: "Cek Kesehatan Gratis Tabalong & Pentingnya Skrining | Raihan Farma"
 meta_description: "Lebih dari 23 ribu warga Tabalong telah mengikuti CKG hingga Mei 2026. Pahami manfaat skrining dan pentingnya tindak lanjut hasil pemeriksaan."
+cover: "/images/articles/cek-kesehatan-komunitas-tabalong.webp"
+cover_alt: "Ilustrasi pemeriksaan tekanan darah dalam kegiatan kesehatan masyarakat."
 category: "Pencegahan"
 keywords: ["cek kesehatan gratis Tabalong", "CKG Tabalong", "cek kesehatan Tanjung", "skrining kesehatan"]
 published_at: "2026-09-13"

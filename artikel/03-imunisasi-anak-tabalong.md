@@ -3,6 +3,8 @@ title: "Imunisasi Anak di Tabalong: Manfaat, KIPI, dan Hal yang Perlu Dipahami O
 slug: "imunisasi-anak-tabalong-manfaat-kipi"
 meta_title: "Imunisasi Anak Tabalong: Manfaat & KIPI | Raihan Farma"
 meta_description: "Cakupan imunisasi dasar lengkap Tabalong 2025 sekitar 88%. Pahami manfaat vaksin, KIPI, dan pentingnya melengkapi imunisasi anak."
+cover: "/images/articles/imunisasi-anak.webp"
+cover_alt: "Ilustrasi orang tua mendampingi anak saat imunisasi rutin."
 category: "Kesehatan Anak"
 keywords: ["imunisasi anak Tabalong", "KIPI imunisasi", "imunisasi dasar lengkap", "kesehatan anak Tabalong"]
 published_at: "2026-09-13"

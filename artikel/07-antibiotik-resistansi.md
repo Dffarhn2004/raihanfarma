@@ -3,6 +3,8 @@ title: "Antibiotik Bukan Obat untuk Semua Penyakit: Mengapa Penggunaannya Harus 
 slug: "antibiotik-resistansi-antimikroba-penggunaan-bijak"
 meta_title: "Antibiotik & Resistansi: Gunakan dengan Bijak | Raihan Farma"
 meta_description: "Penggunaan antibiotik yang tidak tepat mendorong resistansi antimikroba. Pahami kapan antibiotik diperlukan dan kebiasaan yang harus dihindari."
+cover: "/images/articles/antibiotik-bijak.webp"
+cover_alt: "Ilustrasi apoteker menjelaskan kemasan obat tanpa merek kepada pelanggan."
 category: "Obat dan Farmasi"
 keywords: ["antibiotik", "resistansi antibiotik", "apotek Tanjung Tabalong", "resistansi antimikroba"]
 published_at: "2026-09-13"

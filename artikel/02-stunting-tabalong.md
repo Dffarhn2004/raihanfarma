@@ -3,6 +3,8 @@ title: "Stunting di Tabalong: Mengapa 1.000 Hari Pertama Kehidupan Sangat Pentin
 slug: "stunting-tabalong-1000-hari-pertama-kehidupan"
 meta_title: "Stunting di Tabalong & Pentingnya 1.000 HPK | Raihan Farma"
 meta_description: "Prevalensi stunting Tabalong menjadi perhatian. Pahami 1.000 hari pertama kehidupan, gizi, MPASI, pertumbuhan anak, dan pencegahannya."
+cover: "/images/articles/stunting-1000-hari-pertama.webp"
+cover_alt: "Ilustrasi orang tua menyiapkan makanan untuk anak di rumah."
 category: "Kesehatan Anak"
 keywords: ["stunting Tabalong", "1000 HPK", "gizi anak Tabalong", "kesehatan anak Tanjung"]
 published_at: "2026-09-13"

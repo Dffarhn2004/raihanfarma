@@ -3,6 +3,8 @@ title: "Menjaga Berat Badan Sehat Tanpa Diet Ekstrem: Fokus pada Kebiasaan yang 
 slug: "berat-badan-sehat-tanpa-diet-ekstrem"
 meta_title: "Berat Badan Sehat Tanpa Diet Ekstrem | Raihan Farma"
 meta_description: "Obesitas adalah kondisi kompleks. Fokus pada pola makan, aktivitas, tidur, dan kebiasaan yang berkelanjutan daripada diet ekstrem."
+cover: "/images/articles/berat-badan-sehat-tanpa-diet-ekstrem.webp"
+cover_alt: "Ilustrasi orang dewasa menyiapkan hidangan seimbang di dapur rumah."
 category: "Pola Hidup Sehat"
 keywords: ["berat badan sehat", "diet sehat", "obesitas", "turun berat badan", "pola hidup sehat"]
 published_at: "2026-09-13"

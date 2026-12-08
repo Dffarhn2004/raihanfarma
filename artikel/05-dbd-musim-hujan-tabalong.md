@@ -3,6 +3,8 @@ title: "Waspada DBD Saat Musim Hujan: Cara Melindungi Keluarga dari Demam Berdar
 slug: "dbd-musim-hujan-tabalong-3m-plus"
 meta_title: "Cegah DBD di Tabalong dengan 3M Plus | Raihan Farma"
 meta_description: "Kenali gejala, tanda bahaya, dan langkah 3M Plus untuk membantu mencegah demam berdarah di rumah dan lingkungan."
+cover: "/images/articles/dbd-musim-hujan-tabalong.webp"
+cover_alt: "Ilustrasi anggota keluarga membersihkan genangan air di halaman setelah hujan."
 category: "Penyakit Menular"
 keywords: ["DBD Tabalong", "demam berdarah Tanjung", "3M Plus", "gejala DBD"]
 published_at: "2026-09-13"

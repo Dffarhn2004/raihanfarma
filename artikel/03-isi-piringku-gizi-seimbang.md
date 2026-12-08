@@ -3,6 +3,8 @@ title: "Isi Piringku: Cara Sederhana Menyusun Makan Seimbang Setiap Hari"
 slug: "isi-piringku-gizi-seimbang"
 meta_title: "Isi Piringku: Panduan Makan Gizi Seimbang | Raihan Farma"
 meta_description: "Tidak perlu diet rumit. Gunakan prinsip Isi Piringku untuk membantu menyusun makanan yang lebih beragam dan seimbang setiap hari."
+cover: "/images/articles/isi-piringku-gizi-seimbang.webp"
+cover_alt: "Ilustrasi hidangan rumahan dengan nasi, lauk, sayur, dan buah."
 category: "Pola Hidup Sehat"
 keywords: ["Isi Piringku", "gizi seimbang", "makanan sehat", "pola makan sehat Tabalong", "sayur buah"]
 published_at: "2026-09-13"

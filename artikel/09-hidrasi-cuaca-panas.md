@@ -3,6 +3,8 @@ title: "Tetap Terhidrasi Saat Cuaca Panas: Cara Mengenali Tubuh Kekurangan Caira
 slug: "hidrasi-cuaca-panas-kekurangan-cairan"
 meta_title: "Hidrasi Saat Cuaca Panas: Tips Aman | Raihan Farma"
 meta_description: "Cuaca panas meningkatkan kehilangan cairan melalui keringat. Pelajari cara menjaga hidrasi, tanda dehidrasi, dan kelompok yang perlu lebih berhati-hati."
+cover: "/images/articles/hidrasi-cuaca-panas.webp"
+cover_alt: "Ilustrasi seseorang mengisi ulang botol air di halaman rumah."
 category: "Pola Hidup Sehat"
 keywords: ["hidrasi", "dehidrasi", "cuaca panas", "minum air putih", "kesehatan Tabalong"]
 published_at: "2026-09-13"
