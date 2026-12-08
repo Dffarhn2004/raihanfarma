@@ -4,16 +4,13 @@ import { useState } from "react";
 import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
 import { ArticlesTeaser } from "@/components/home/articles-teaser";
-import { Benefits } from "@/components/home/benefits";
-import { DoctorSection } from "@/components/home/doctor-section";
 import { Faq } from "@/components/home/faq";
 import { Hero } from "@/components/home/hero";
-import { IntroStrip } from "@/components/home/intro-strip";
-import { Location } from "@/components/home/location";
+import { HomeLocation } from "@/components/home/home-location";
+import { HomeServices } from "@/components/home/home-services";
 import { MobileCta } from "@/components/home/mobile-cta";
 import { PharmacyJsonLd } from "@/components/home/pharmacy-json-ld";
-import { Schedule } from "@/components/home/schedule";
-import { Services } from "@/components/home/services";
+import { TeamSchedule } from "@/components/home/team-schedule";
 import type { ArticleSummary } from "@/lib/article-types";
 
 type HomePageProps = {
@@ -32,14 +29,11 @@ export function HomePage({ latestArticles }: HomePageProps) {
         homeHref="#beranda"
       />
       <Hero />
-      <IntroStrip />
-      <Services />
-      <DoctorSection />
-      <Schedule />
-      <Benefits />
-      <Faq />
+      <HomeServices />
+      <TeamSchedule />
       <ArticlesTeaser articles={latestArticles} />
-      <Location />
+      <Faq />
+      <HomeLocation />
       <Footer homeHref="#beranda" />
       <MobileCta />
       <PharmacyJsonLd />

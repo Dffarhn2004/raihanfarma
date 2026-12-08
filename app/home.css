@@ -1,0 +1,98 @@
+/* Homepage: plain, information-first layout. Palette comes from homepage-redesign.css. */
+
+/* No decorative italic accents in headings, site-wide. */
+:is(.homepage-redesign,.site-shell,.article-shell) h1 em,
+:is(.homepage-redesign,.site-shell,.article-shell) h2 em{font-style:normal;font-weight:inherit;color:inherit}
+
+.homepage-redesign .hp-section{padding:80px 0;background:var(--rf-paper)}
+.homepage-redesign .hp-section-tint{background:var(--rf-sage)}
+.homepage-redesign .hp-heading{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-bottom:32px}
+.homepage-redesign .hp-heading h2{margin:0;color:var(--rf-forest);font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3.2vw,38px);font-weight:600;line-height:1.15;letter-spacing:-.8px}
+.homepage-redesign .hp-heading p{margin:0;max-width:420px;color:var(--rf-muted);font-size:15px;line-height:1.6}
+.homepage-redesign .hp-link{display:inline-flex;align-items:center;gap:6px;color:var(--rf-green);font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap}
+.homepage-redesign .hp-link:hover{color:var(--rf-rust)}
+.homepage-redesign .hp-link .icon{width:15px;height:15px}
+.homepage-redesign .hp-actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Hero */
+.homepage-redesign .hp-hero{background:var(--rf-paper);border-bottom:1px solid var(--rf-line)}
+.homepage-redesign .hp-hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,.85fr);gap:clamp(32px,6vw,80px);align-items:center;padding-top:72px;padding-bottom:72px}
+.homepage-redesign .hp-hero h1{margin:0;max-width:640px;color:var(--rf-forest);font-family:Fraunces,Georgia,serif;font-size:clamp(36px,4.6vw,56px);font-weight:600;line-height:1.08;letter-spacing:-1.6px}
+.homepage-redesign .hp-lead{max-width:540px;margin:22px 0 28px;color:#4f5f55;font-size:18px;line-height:1.65}
+.homepage-redesign .hp-visit{padding:26px 28px;border:1px solid var(--rf-line);border-radius:8px;background:var(--rf-white)}
+.homepage-redesign .hp-visit h2{margin:0 0 4px;color:var(--rf-forest);font-size:17px;font-weight:700}
+.homepage-redesign .hp-visit dl{margin:0}
+.homepage-redesign .hp-visit dl>div{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--rf-line)}
+.homepage-redesign .hp-visit dl>div:last-child{border-bottom:0}
+.homepage-redesign .hp-visit dt{color:var(--rf-muted);font-size:13px;font-weight:600}
+.homepage-redesign .hp-visit dd{margin:0;color:var(--rf-ink);font-size:15px;font-weight:600;line-height:1.5}
+.homepage-redesign .hp-visit dd small{display:block;margin-top:2px;color:var(--rf-muted);font-size:13px;font-weight:400}
+.homepage-redesign .hp-visit dd a{color:var(--rf-green);text-decoration:none}
+.homepage-redesign .hp-visit dd a:hover{text-decoration:underline}
+.homepage-redesign .hp-visit-note{margin:6px 0 0;padding:12px 14px;border-radius:6px;background:#f3ecd9;color:#6f5628;font-size:13px;line-height:1.5}
+
+/* Services */
+.homepage-redesign .hp-services{margin:0;padding:0;list-style:none;border-top:1px solid var(--rf-line)}
+.homepage-redesign .hp-services li{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:20px;align-items:center;padding:24px 0;border-bottom:1px solid var(--rf-line)}
+.homepage-redesign .hp-service-icon{width:44px;height:44px;display:grid;place-items:center;border-radius:8px;background:var(--rf-sage);color:var(--rf-green)}
+.homepage-redesign .hp-service-icon .icon{width:21px;height:21px}
+.homepage-redesign .hp-services h3{margin:0 0 4px;color:var(--rf-forest);font-size:19px;font-weight:700}
+.homepage-redesign .hp-services p{margin:0;max-width:620px;color:var(--rf-muted);font-size:15px;line-height:1.6}
+
+/* Team + schedule */
+.homepage-redesign .hp-team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.homepage-redesign .hp-person{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;padding:24px;border:1px solid var(--rf-line);border-radius:8px;background:var(--rf-white)}
+.homepage-redesign .hp-person-photo{width:120px;height:120px;border-radius:8px;object-fit:cover;object-position:28% 22%;background:#d6ddcf}
+.homepage-redesign .hp-person-crop{overflow:hidden}
+.homepage-redesign .hp-person-crop img{display:block;width:100%;height:100%;object-fit:cover;transform:translate(17%,11%) scale(2);transform-origin:17% 11%}
+.homepage-redesign .hp-person-mono{display:grid;place-items:center;color:var(--rf-white);background:var(--rf-green);font-family:Fraunces,Georgia,serif;font-size:52px;font-weight:600}
+.homepage-redesign .hp-role{margin:0 0 4px;color:var(--rf-rust);font-size:13px;font-weight:700}
+.homepage-redesign .hp-person h3{margin:0 0 8px;color:var(--rf-forest);font-size:19px;font-weight:700;line-height:1.3}
+.homepage-redesign .hp-person-body>p:not(.hp-role){margin:0 0 14px;color:var(--rf-muted);font-size:14px;line-height:1.6}
+.homepage-redesign .hp-hours{margin:0 0 18px;border-top:1px solid var(--rf-line)}
+.homepage-redesign .hp-hours>div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--rf-line);font-size:14px}
+.homepage-redesign .hp-hours dt{color:var(--rf-muted)}
+.homepage-redesign .hp-hours dd{margin:0;color:var(--rf-forest);font-weight:700}
+
+/* Articles on home */
+.homepage-redesign .hp-section .article-grid{gap:20px}
+
+/* FAQ (shared component, restyled for home) */
+.homepage-redesign .faq-section{padding:80px 0;background:var(--rf-paper)}
+.homepage-redesign .faq-layout{gap:64px}
+.homepage-redesign .faq-layout .eyebrow{display:none}
+.homepage-redesign .faq-layout h2{font-size:clamp(28px,3.2vw,38px);letter-spacing:-.8px}
+.homepage-redesign .faq-item button{font-size:16px}
+
+/* Location */
+.homepage-redesign .hp-location{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);overflow:hidden;border:1px solid var(--rf-line);border-radius:8px;background:var(--rf-white)}
+.homepage-redesign .hp-map{position:relative;min-height:340px;background:#dfe5d4}
+.homepage-redesign .hp-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.homepage-redesign .hp-contact{padding:28px;display:flex;flex-direction:column;gap:20px}
+.homepage-redesign .hp-contact address{margin:0;color:var(--rf-ink);font-size:15px;font-style:normal;line-height:1.65}
+.homepage-redesign .hp-contact address strong{display:block;margin-bottom:4px;color:var(--rf-forest);font-size:17px}
+.homepage-redesign .hp-contact p{margin:0;color:var(--rf-muted);font-size:14px;line-height:1.6}
+.homepage-redesign .hp-contact p a{color:var(--rf-forest);font-size:18px;font-weight:700;text-decoration:none}
+.homepage-redesign .hp-contact .hp-actions{margin-top:auto}
+.homepage-redesign .hp-contact .button.secondary{border-color:#aeb9aa;color:var(--rf-forest)}
+
+@media(max-width:900px){
+  .homepage-redesign .hp-hero-grid{grid-template-columns:1fr;padding-top:48px;padding-bottom:48px}
+  .homepage-redesign .hp-team{grid-template-columns:1fr}
+  .homepage-redesign .hp-location{grid-template-columns:1fr}
+  .homepage-redesign .hp-map{min-height:260px}
+}
+@media(max-width:680px){
+  .homepage-redesign .hp-section,.homepage-redesign .faq-section{padding:56px 0}
+  .homepage-redesign .hp-heading{flex-direction:column;align-items:flex-start;gap:8px;margin-bottom:24px}
+  .homepage-redesign .hp-lead{font-size:16px}
+  .homepage-redesign .hp-actions .button{flex:1 1 100%}
+  .homepage-redesign .hp-visit{padding:20px}
+  .homepage-redesign .hp-visit dl>div{grid-template-columns:84px 1fr}
+  .homepage-redesign .hp-services li{grid-template-columns:44px minmax(0,1fr);gap:14px;padding:20px 0}
+  .homepage-redesign .hp-services .hp-link{grid-column:2}
+  .homepage-redesign .hp-person{grid-template-columns:84px minmax(0,1fr);gap:16px;padding:18px}
+  .homepage-redesign .hp-person-photo{width:84px;height:84px}
+  .homepage-redesign .hp-person-mono{font-size:36px}
+  .homepage-redesign .hp-contact{padding:22px 20px}
+}

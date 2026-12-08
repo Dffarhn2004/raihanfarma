@@ -1,80 +1,75 @@
-import Image from "next/image";
 import { Icon } from "@/components/ui/icon";
-import { DOCTOR_IMAGE, MAPS_DIRECTIONS_URL, WHATSAPP_URL } from "@/lib/constants";
-import { DOCTOR } from "@/lib/site-data";
+import {
+  BUSINESS,
+  MAPS_DIRECTIONS_URL,
+  PHONE_DISPLAY,
+  PHONE_TEL,
+  WHATSAPP_URL
+} from "@/lib/constants";
+import { DOCTOR, PRACTICE_SCHEDULE, PSYCHOLOGIST } from "@/lib/site-data";
 
 export function Hero() {
   return (
-    <section id="beranda" className="hero editorial-hero">
-      <div className="container editorial-hero-grid">
-        <div className="editorial-hero-copy">
-          <p className="editorial-kicker">
-            <span className="editorial-kicker-mark" /> KESEHATAN KELUARGA · HIKUN
+    <section id="beranda" className="hp-hero">
+      <div className="container hp-hero-grid">
+        <div className="hp-hero-copy">
+          <h1>Apotek dan praktik dokter umum di Tanjung, Tabalong</h1>
+          <p className="hp-lead">
+            Konsultasi dokter umum, praktik psikologi, dan layanan obat serta resep
+            di Hikun. Kami melayani rawat jalan dan tidak menyediakan rawat inap.
           </p>
-          <h1 className="editorial-hero-title">
-            Kesehatan keluarga,
-            <br />
-            <em>dekat dari rumah.</em>
-          </h1>
-          <p className="editorial-hero-lead">
-            Apotek, praktik dokter umum, dan layanan psikologi untuk warga
-            Tanjung — hadir di satu tempat di Hikun.
-          </p>
-          <div className="editorial-hero-actions">
+          <div className="hp-actions">
             <a className="button primary" href={WHATSAPP_URL}>
-              Hubungi via WhatsApp <Icon name="arrow" />
+              Daftar lewat WhatsApp <Icon name="arrow" />
             </a>
-            <a className="button secondary" href="/jadwal">
-              Lihat jadwal praktik
+            <a
+              className="button secondary"
+              href={MAPS_DIRECTIONS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Petunjuk arah
             </a>
           </div>
-          <a
-            className="editorial-address"
-            href={MAPS_DIRECTIONS_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span className="editorial-address-icon">
-              <Icon name="pin" />
-            </span>
-            <span>
-              Jl. Basuki Rahmat No.29, Hikun
-              <small>Petunjuk arah ke Raihan Farma</small>
-            </span>
-            <Icon name="arrow" />
-          </a>
         </div>
 
-        <div className="editorial-hero-visual">
-          <div className="editorial-photo-frame">
-            <Image
-              className="editorial-doctor-photo"
-              src={DOCTOR_IMAGE}
-              fill
-              priority
-              sizes="(max-width: 760px) 90vw, 47vw"
-              alt={`${DOCTOR.name}, dokter umum di Raihan Farma`}
-            />
-            <div className="editorial-photo-wash" />
-            <div className="editorial-photo-topline">
-              <span>RAIHAN FARMA</span>
-              <span>HIKUN · TANJUNG</span>
+        <aside className="hp-visit" aria-label="Informasi kunjungan">
+          <h2>Info kunjungan</h2>
+          <dl>
+            <div>
+              <dt>Dokter umum</dt>
+              <dd>
+                {PRACTICE_SCHEDULE.doctorWeekdays}, {PRACTICE_SCHEDULE.doctorWeekdayHours}
+                <br />
+                {PRACTICE_SCHEDULE.doctorSunday}, {PRACTICE_SCHEDULE.doctorSundayHours}
+                <small>{DOCTOR.name}</small>
+              </dd>
             </div>
-            <div className="editorial-doctor-caption">
-              <div>
-                <span>LAYANAN DOKTER UMUM</span>
-                <strong>{DOCTOR.name}</strong>
-              </div>
-              <a href="/tim" aria-label="Kenali tim Raihan Farma">
-                <Icon name="arrow" />
-              </a>
+            <div>
+              <dt>Psikologi</dt>
+              <dd>
+                {PSYCHOLOGIST.hoursNote}
+                <small>{PSYCHOLOGIST.name}</small>
+              </dd>
             </div>
-          </div>
-          <div className="editorial-photo-index" aria-hidden="true">
-            <span>01</span>
-            <span>DEKAT · HANGAT · TERARAH</span>
-          </div>
-        </div>
+            <div>
+              <dt>Alamat</dt>
+              <dd>
+                {BUSINESS.address.streetAddress}, {BUSINESS.address.locality},
+                Kec. {BUSINESS.address.city}, Kab. Tabalong
+              </dd>
+            </div>
+            <div>
+              <dt>Telepon</dt>
+              <dd>
+                <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>
+              </dd>
+            </div>
+          </dl>
+          <p className="hp-visit-note">
+            Jam praktik bisa berubah. Konfirmasi lewat WhatsApp sebelum datang.
+          </p>
+        </aside>
       </div>
     </section>
   );

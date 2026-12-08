@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { LOGO_ALT, LOGO_PATH, SITE_URL } from "@/lib/constants";
 import "./globals.css";
 import "./homepage-redesign.css";
+import "./home.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s | Raihan Farma"
   },
   description:
-    "Raihan Farma melayani apotek, konsultasi dokter umum, dan praktik psikologi bersama Saudah, S. Psi. di Hikun, Tanjung, Tabalong. Lihat jadwal, lokasi, dan hubungi WhatsApp.",
+    "Apotek, praktik dokter umum, dan psikologi di Hikun, Tanjung, Tabalong. Lihat jadwal praktik, lokasi, dan daftar lewat WhatsApp.",
   keywords: [
     "apotek Tanjung Tabalong",
     "dokter umum Tanjung Tabalong",

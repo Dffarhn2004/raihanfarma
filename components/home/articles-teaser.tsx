@@ -10,20 +10,13 @@ export function ArticlesTeaser({ articles }: ArticlesTeaserProps) {
   if (articles.length === 0) return null;
 
   return (
-    <section className="section articles-teaser-section" id="artikel">
+    <section className="hp-section hp-section-tint" id="artikel">
       <div className="container">
-        <div className="articles-heading editorial-articles-heading">
-          <p className="eyebrow">06 / EDUKASI KESEHATAN</p>
-          <div>
-            <h2>
-              Belajar hidup sehat,
-              <br />
-              <em>pelan-pelan.</em>
-            </h2>
-            <p>
-              Catatan kesehatan yang bersumber jelas dan mudah diterapkan untuk keluarga di Tanjung dan Tabalong.
-            </p>
-          </div>
+        <div className="hp-heading">
+          <h2>Artikel kesehatan</h2>
+          <a className="hp-link" href="/artikel">
+            Semua artikel <Icon name="arrow" />
+          </a>
         </div>
 
         <div className="article-grid teaser-grid">
@@ -31,10 +24,6 @@ export function ArticlesTeaser({ articles }: ArticlesTeaserProps) {
             <ArticleCard key={article.slug} article={article} index={index} />
           ))}
         </div>
-
-        <a className="text-link articles-teaser-link" href="/artikel">
-          Lihat semua artikel <Icon name="arrow" />
-        </a>
       </div>
     </section>
   );

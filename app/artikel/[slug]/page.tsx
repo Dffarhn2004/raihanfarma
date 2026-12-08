@@ -22,7 +22,8 @@ export function generateMetadata({ params }: ArticlePageProps): Metadata {
   if (!article) return {};
 
   return {
-    title: article.metaTitle,
+    // Layout title template already appends "| Raihan Farma"; avoid doubling it.
+    title: article.metaTitle.replace(/\s*[|–-]\s*Raihan Farma\s*$/i, ""),
     description: article.metaDescription,
     keywords: article.keywords,
     authors: [{ name: article.author }],

@@ -8,7 +8,7 @@ import { DOCTOR, PRACTICE_SCHEDULE, PSYCHOLOGIST } from "@/lib/site-data";
 
 export const metadata: Metadata = {
   title: "Jadwal Praktik Dokter & Psikologi Tanjung",
-  description: `Jadwal praktik ${DOCTOR.name} (Senin–Sabtu 16.00–21.00, Minggu 19.00–21.00) dan konsultasi psikologi ${PSYCHOLOGIST.name} dengan janji di Raihan Farma, Tanjung Tabalong.`,
+  description: `Jadwal dokter umum ${DOCTOR.name} (Senin–Sabtu 16.00–21.00, Minggu 19.00–21.00) dan psikologi dengan janji di Raihan Farma, Tanjung Tabalong.`,
   keywords: [
     "jadwal dokter Tanjung",
     "jadwal psikolog Tabalong",
