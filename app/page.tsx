@@ -3,7 +3,7 @@ import { getLatestArticles } from "@/lib/articles";
 
 export default function Home() {
   const latestArticles = getLatestArticles(3).map(
-    ({ slug, title, metaDescription, category, keywords, cover, coverAlt, publishedAt }) => ({
+    ({ slug, title, metaDescription, category, keywords, cover, coverAlt, readingMinutes, publishedAt }) => ({
       slug,
       title,
       metaDescription,
@@ -11,6 +11,7 @@ export default function Home() {
       keywords,
       cover,
       coverAlt,
+      readingMinutes,
       publishedAt
     })
   );
