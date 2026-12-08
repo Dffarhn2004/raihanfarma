@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { LOGO_ALT, LOGO_PATH, SITE_URL } from "@/lib/constants";
 import "./globals.css";
+import "./homepage-redesign.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

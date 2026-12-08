@@ -39,8 +39,8 @@ export default function ArtikelIndexPage() {
           </header>
 
           <div className="article-grid">
-            {articles.map((article) => (
-              <ArticleCard key={article.slug} article={article} />
+            {articles.map((article, index) => (
+              <ArticleCard key={article.slug} article={article} index={index} />
             ))}
           </div>
         </div>

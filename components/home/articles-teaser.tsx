@@ -12,23 +12,23 @@ export function ArticlesTeaser({ articles }: ArticlesTeaserProps) {
   return (
     <section className="section articles-teaser-section" id="artikel">
       <div className="container">
-        <div className="section-heading">
+        <div className="articles-heading editorial-articles-heading">
+          <p className="eyebrow">06 / EDUKASI KESEHATAN</p>
           <div>
-            <p className="eyebrow">ARTIKEL KESEHATAN</p>
             <h2>
-              Edukasi untuk
+              Belajar hidup sehat,
               <br />
-              <em>keluarga Tabalong.</em>
+              <em>pelan-pelan.</em>
             </h2>
+            <p>
+              Catatan kesehatan yang bersumber jelas dan mudah diterapkan untuk keluarga di Tanjung dan Tabalong.
+            </p>
           </div>
-          <p>
-            Tips dan informasi kesehatan yang relevan dengan kebutuhan warga Tanjung — disusun agar mudah dipahami.
-          </p>
         </div>
 
         <div className="article-grid teaser-grid">
-          {articles.map((article) => (
-            <ArticleCard key={article.slug} article={article} />
+          {articles.map((article, index) => (
+            <ArticleCard key={article.slug} article={article} index={index} />
           ))}
         </div>
 

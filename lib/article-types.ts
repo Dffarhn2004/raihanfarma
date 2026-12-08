@@ -5,6 +5,9 @@ export type Article = {
   metaDescription: string;
   category: string;
   keywords: string[];
+  cover?: string;
+  coverAlt?: string;
+  readingMinutes: number;
   publishedAt: string;
   updatedAt: string;
   author: string;
@@ -13,5 +16,5 @@ export type Article = {
 
 export type ArticleSummary = Pick<
   Article,
-  "slug" | "title" | "metaDescription" | "category" | "publishedAt"
+  "slug" | "title" | "metaDescription" | "category" | "keywords" | "cover" | "coverAlt" | "readingMinutes" | "publishedAt"
 >;

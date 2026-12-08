@@ -26,7 +26,7 @@ export function Services({ showHeading = true }: ServicesProps) {
           </div>
         ) : null}
         <div className="service-grid">
-          <article className="service-card featured">
+          <article id="layanan-dokter" className="service-card featured">
             <div className="service-icon">
               <Icon name="doctor" />
             </div>
@@ -45,7 +45,7 @@ export function Services({ showHeading = true }: ServicesProps) {
             </a>
             <span className="card-number">01</span>
           </article>
-          <article className="service-card">
+          <article id="layanan-psikologi" className="service-card">
             <div className="service-icon light">
               <Icon name="heart" />
             </div>
@@ -64,7 +64,7 @@ export function Services({ showHeading = true }: ServicesProps) {
             </a>
             <span className="card-number">02</span>
           </article>
-          <article className="service-card">
+          <article id="layanan-apotek" className="service-card">
             <div className="service-icon amber">
               <Icon name="pill" />
             </div>
